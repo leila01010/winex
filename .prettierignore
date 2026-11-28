@@ -1,0 +1,7 @@
+package-lock.json
+.output/
+.nuxt/
+.nitro/
+.data/
+.cache/
+dist/

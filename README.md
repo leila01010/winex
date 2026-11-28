@@ -1,4 +1,5 @@
 # Winex
+
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
@@ -38,6 +39,14 @@ yarn dev
 # bun
 bun run dev
 ```
+
+## Code quality
+
+- `npm run lint` checks JavaScript, TypeScript, and Vue files with ESLint.
+- `npm run lint:fix` applies ESLint's automatic fixes.
+- `npm run format:check` checks formatting; `npm run format` applies it.
+
+`npm install` sets up the Husky pre-commit hook. On commit, lint-staged runs ESLint and Prettier on matching staged files only. If a check still fails after automatic fixes, the commit is blocked.
 
 ## Production
 
