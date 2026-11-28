@@ -48,6 +48,10 @@ bun run dev
 
 `npm install` sets up the Husky pre-commit hook. On commit, lint-staged runs ESLint and Prettier on matching staged files only. If a check still fails after automatic fixes, the commit is blocked.
 
+## Local icons
+
+Place SVG files in [app/assets/icons/](app/assets/icons/) and use the filename without `.svg` with the `wi:` prefix. For example, `check.svg` is available as `<Icon name="wi:check" />`. The app serves these icons locally and does not fall back to the public Iconify API.
+
 ## Production
 
 Build the application for production:
